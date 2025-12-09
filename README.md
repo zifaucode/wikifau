@@ -1,6 +1,6 @@
 # WikiFAU - Wiki Journal
 
-WikiFAU adalah aplikasi web berbasis Laravel yang berfungsi sebagai knowledge repository atau platform untuk berbagi artikel, dokumentasi, dan pengetahuan. Aplikasi ini dilengkapi dengan panel admin untuk mengelola konten dan dokumentasi komponen UI. Aplikasi ini dibuat dengan bantuan AI. Tjuan dibuat ini hanya untuk keperluan pribadi untuk keperluan development web dengan Laravel (saat ini versi 12) sebagai awal membuat project dengan template yang elegan.
+WikiFAU adalah aplikasi web berbasis Laravel yang berfungsi sebagai knowledge repository atau platform untuk berbagi artikel, dokumentasi, dan pengetahuan. Aplikasi ini dilengkapi dengan panel admin untuk mengelola konten dan dokumentasi komponen UI. Aplikasi ini dibuat dengan bantuan AI. Tujuan awal dibuat hanya untuk keperluan pribadi berupa development web dengan Laravel (saat ini versi 12) sebagai awal membuat project dengan template yang elegan.
 
 ## 📋 Daftar Isi
 
